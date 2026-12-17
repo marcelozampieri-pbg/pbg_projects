@@ -1,15 +1,33 @@
-Portobello Group
-
-Marcelo Zampieri Pereira da Silva
-MKT
-
 # PBG | Marketing Intelligence Projects
 
-Repositório de projetos de inteligência de marketing orientados a dados, com foco na integração de informações comerciais, na identificação de oportunidades de mercado e na avaliação da efetividade dos investimentos em marketing.
+**Empresa:** Portobello Group  
+**Área:** Marketing (MKT)  
+**Responsável:** Marcelo Zampieri Pereira da Silva
+
+## Visão geral
+
+Este repositório reúne iniciativas de inteligência de marketing voltadas à transformação de dados comerciais e estratégicos em soluções de apoio à tomada de decisão na Portobello Group.
+
+Os projetos possuem duas frentes complementares: compreender quais produtos possuem maior potencial comercial para cada perfil de cliente e região, e avaliar como os investimentos em marketing se relacionam com os resultados comerciais.
+
+A proposta é integrar engenharia de dados, inteligência de negócios, estatística e inteligência artificial para desenvolver soluções analíticas escaláveis, contribuindo para uma atuação de marketing cada vez mais orientada por dados.
+
+| Projeto | Pergunta de negócio |
+| --- | --- |
+| Smart Portfolio Intelligence | Quais produtos devemos direcionar para cada cliente e região? |
+| Marketing Investment Intelligence | Onde e como devemos investir os recursos de marketing para melhorar os resultados? |
 
 ## Objetivo
 
-Desenvolver soluções analíticas que transformem dados em informações acionáveis, apoiando a tomada de decisão, a estratégia comercial e a alocação de recursos de marketing.
+Desenvolver soluções analíticas que transformem dados em informações acionáveis, apoiando:
+
+- A identificação de oportunidades comerciais.
+- A personalização do portfólio por perfil de cliente.
+- O direcionamento estratégico de lançamentos e produtos premium.
+- A avaliação da efetividade dos investimentos em marketing.
+- A otimização da distribuição dos recursos disponíveis.
+- A redução da dependência de análises manuais.
+- A tomada de decisão baseada em evidências.
 
 ## Projetos
 
@@ -17,7 +35,7 @@ Desenvolver soluções analíticas que transformem dados em informações acion�
 
 Desenvolvimento de uma solução para análise do perfil comercial dos pontos de venda (PDVs), considerando sell-out, estoque, portfólio, faixas de preço e características regionais.
 
-O projeto busca apoiar a definição do mix de produtos, a identificação de oportunidades comerciais e o direcionamento de produtos premium e lançamentos.
+O projeto busca apoiar a definição do mix de produtos, a identificação de oportunidades comerciais e o direcionamento de produtos premium e lançamentos, permitindo compreender quais produtos apresentam maior potencial para cada perfil de cliente.
 
 **Entregável principal:** dashboard analítico em Tableau, com possibilidade de evolução para modelos de recomendação baseados em machine learning.
 
@@ -25,7 +43,7 @@ O projeto busca apoiar a definição do mix de produtos, a identificação de op
 
 Desenvolvimento de uma solução para análise dos investimentos em marketing nos canais de Exportação, Revenda e Engenharia, relacionando ações realizadas, recursos investidos e resultados comerciais.
 
-O projeto busca avaliar a efetividade dos investimentos, estimar o retorno incremental quando os dados e o desenho analítico permitirem e apoiar a distribuição estratégica do orçamento.
+O projeto busca avaliar a efetividade dos investimentos, identificar oportunidades de melhoria, estimar o retorno incremental quando os dados e o desenho analítico permitirem e apoiar a distribuição estratégica do orçamento.
 
 **Entregável principal:** solução analítica com indicadores, dashboards e modelos estatísticos para avaliação dos investimentos.
 
@@ -64,7 +82,9 @@ A arquitetura representa o fluxo de referência proposto, sujeito à disponibili
 | Marketing Investment Intelligence | 98–158 h | 72–124 h | 170–282 h |
 | **Total** | **158–250 h** | **122–208 h** | **280–458 h** |
 
-Considerando uma dedicação aproximada de 20 horas semanais e execução sequencial, a estimativa consolidada é de 8–13 semanas para os MVPs e 14–23 semanas para o escopo completo, incluindo as evoluções previstas. Os prazos são indicativos e podem variar conforme a disponibilidade e qualidade dos dados, as dependências técnicas e as validações de negócio.
+Considerando uma dedicação aproximada de 20 horas semanais e execução sequencial, a estimativa consolidada é de 8–13 semanas para os MVPs (produtos mínimos viáveis) e 14–23 semanas para o escopo completo, incluindo as evoluções previstas.
+
+Os prazos são indicativos e podem variar conforme a disponibilidade e qualidade dos dados, as dependências técnicas e as validações de negócio.
 
 ## Estrutura do repositório
 
