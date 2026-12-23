@@ -8,7 +8,7 @@
 
 Os três primeiros projetos ajudam a escolher o mix de cada loja, entender as vendas perdidas e priorizar novos mercados. Os seguintes usam essas informações para avaliar investimentos, testar lançamentos, planejar reposições e revisar preços.
 
-[Ordem de implementação](#ordem) · [Benefícios para Exportação](#exportacao) · [Planejamento](#planejamento) · [Arquitetura e governança](#metodo)
+[Ordem de implementação](#ordem) · [PBG Partner Intelligence](#pbg-partner-intelligence) · [Planejamento](#planejamento) · [Arquitetura e governança](#metodo)
 
 <a name="ordem"></a>
 
@@ -29,7 +29,7 @@ Selecione um projeto para ver o objetivo, as etapas e a entrega da primeira vers
 | 09 | [Previsão de demanda e ruptura de estoque](#p09) | Antecipar a reposição | 76–124 h | 5/5 | 5/5 |
 | 10 | [Otimização de preços](#p10) | Proteger a margem ao revisar preços | 80–136 h | 5/5 | 5/5 |
 
-**Dez MVPs · 580–938 h · 29–47 semanas** para um analista com 20 h semanais, em sequência. O [piloto de benefícios para Exportação](#exportacao) pode começar assim que a família de produtos for escolhida no projeto 01.
+**Dez MVPs · 580–938 h · 29–47 semanas** para um analista com 20 h semanais, em sequência. O [PBG Partner Intelligence](#pbg-partner-intelligence) tem cronograma próprio e pode reaproveitar a base de produtos e parceiros do projeto 01.
 
 A numeração indica a ordem de execução. As duas pastas originais mantêm os nomes anteriores para preservar os links. O estudo de investimentos, documentado na pasta 02, ocupa a posição 04 neste plano.
 
@@ -114,7 +114,7 @@ Comparar ações de Revenda, Engenharia e Exportação e estimar, quando os dado
 
 **Entrega.** Painel dos três canais e parecer sobre o retorno adicional por ferramenta. Uma relação entre receita total e despesa serve para acompanhamento. A redistribuição da verba exige evidência do retorno do gasto adicional.
 
-[Escopo original](./02%20-%20MKT%20Investiment/README.md) · [Pipeline detalhado](./02%20-%20MKT%20Investiment/Pipeline.md) · [Piloto de Exportação](#exportacao)
+[Escopo original](./02%20-%20MKT%20Investiment/README.md) · [Pipeline detalhado](./02%20-%20MKT%20Investiment/Pipeline.md) · [Análises para parceiros](#pbg-partner-intelligence)
 
 **Evolução opcional · 72–124 h adicionais.** Replicar estudos elegíveis (20–36 h), estimar curvas de retorno (28–48 h), simular orçamentos (12–20 h) e validar a implantação (12–20 h).
 
@@ -238,55 +238,74 @@ Estimar como o volume e a margem podem mudar diante de uma alteração de preço
 
 <a name="exportacao"></a>
 
-## Exportação · análises em troca do sell-out
+## PBG Partner Intelligence
 
-**O que o importador recebe?** Antes de fechar a próxima compra, o parceiro recebe uma página com os produtos que merecem atenção, a ação sugerida, o motivo e o prazo para decidir. A recomendação pode ser antecipar um item, adiar uma compra ou manter um pedido já em trânsito.
+**O que o parceiro ganha ao compartilhar o sell-out?** Indicações de quais categorias desenvolver, quais produtos testar e quando rever uma decisão. A PBG cruza as vendas do parceiro com o desempenho agregado de operações comparáveis, o ciclo das coleções e o histórico de exposição, especificação e fornecimento. Com os resultados dos testes, a PBG pode ajustar o portfólio, os lançamentos e os investimentos de cada canal.
 
-A PBG cruza as vendas locais informadas pelo parceiro (*sell-out*) com o catálogo, as mudanças de coleção e, quando disponíveis, os prazos de produção e entrega. O piloto combina os projetos [01](#p01), [08](#p08) e [09](#p09). Cada importador recebe apenas a análise da própria operação, por produto e família. A comparação usa o histórico dele e dispensa dados de concorrentes ou de outras lojas na região.
+**Nenhuma das dez análises exige dados de estoque.** O parceiro informa período, código do produto, unidade e volume líquido de devoluções por ponto de venda (PDV) ou operação. Quando a construtora aplica o material na obra, a referência passa a ser a especificação ou o consumo por projeto, com cada medida identificada separadamente.
 
-### Análises propostas
+> **Exemplo fictício de entrega.** Os grandes formatos representam 12% dos m² vendidos pelo parceiro e 21% no grupo comparável. Duas referências elegíveis para o canal têm boa aceitação nesse grupo. Confirmar se já foram oferecidas, testar uma delas e acompanhar o volume da família inteira para verificar se houve crescimento ou apenas troca entre produtos.
 
-| Análise | Decisão do importador | Ganho para a PBG |
-|---|---|---|
-| Ritmo de venda | Identificar itens que aceleraram ou desaceleraram em m² por semana. Conferir se houve um pico isolado, como uma venda para uma obra, antes de repetir o lote. | Separar vendas recorrentes de pedidos excepcionais na previsão de demanda. |
-| Composição do mix | Ver quais formatos, acabamentos e linhas ganham participação nas vendas. Selecionar produtos do catálogo com características semelhantes para testar. | Direcionar a oferta ao perfil de compra observado. |
-| Troca de coleção | Se uma saída de linha estiver confirmada, medir a parcela das vendas afetada e avaliar alternativas de mesma aplicação, formato e acabamento antes da mudança. | Planejar a transição e preservar vendas da família. |
-| Desempenho de lançamentos | Comparar as primeiras semanas de oferta com as de lançamentos semelhantes do próprio parceiro. Ver se o volume total da família cresceu ou se as vendas mudaram de item. | Avaliar a aceitação local e ajustar os próximos lotes. |
-| Recebimentos e vendas | Conferir, em vários ciclos, se o volume recebido supera o vendido e revisar o tamanho do lote antes da recompra. | Distinguir abastecimento inicial de consumo recorrente. |
-| Cobertura e risco de falta | Com saldo e entradas datadas, identificar quais produtos podem acabar antes da próxima entrega e até quando é possível intervir. | Priorizar a produção e a expedição dos itens críticos. |
-| Próximo embarque | Simular o que incluir, reduzir ou adiar, considerando a previsão de vendas, os pedidos em trânsito, o limite de carga e as embalagens. | Consolidar pedidos com antecedência e reduzir ajustes urgentes. |
+### Ordem de implementação e aplicabilidade
 
-### Frequência e dados necessários
+O piloto começa pela comparação entre parceiros para localizar oportunidades por categoria e escolher produtos para testar. Tendências e campanhas ficam por último porque exigem históricos e validações mais extensos.
 
-- **Mensal por padrão.** Entregar a revisão do mix, dos lançamentos e das mudanças de coleção antes do próximo pedido. Quando possível, um único arquivo mensal com vendas por semana preserva o detalhe e reduz o trabalho de envio.
-- **Semanal quando ainda for possível agir.** Se o giro ou a previsão de chegada mudar a decisão sobre uma carga em aberto, enviar um alerta apenas para os itens afetados, antes do prazo de alteração. Se o pedido já estiver fechado, combinar a próxima revisão útil com o comprador.
-- **Arquivo mínimo.** Período, código do produto, unidade e volume vendido líquido de devoluções. Mapear o código local para o da PBG uma vez. Distinguir venda zero de período sem informação. Dispensar dados pessoais de consumidores. Para comparar lançamentos, confirmar a data em que cada produto ficou disponível.
-- **Para recomendar quantidade e data.** Confirmar o saldo disponível na data de corte, os recebimentos e as entradas previstas, sem contar a mesma carga duas vezes. A PBG complementa com pedidos em aberto, previsão de chegada ao parceiro, prazos de alteração e múltiplos de embalagem.
-- **Limites.** Uma queda nas vendas pode refletir indisponibilidade. Sem saldo validado, indicar tendências e itens a revisar. A diferença entre remessas e vendas, isoladamente, não mede estoque. Para itens de giro irregular, ampliar a janela de análise e sinalizar a incerteza.
+**Alta** indica aplicação direta quando há dados suficientes. **Cond.** indica que o uso depende do perfil da operação ou de registros adicionais. As notas vão de 1 a 5 e representam a complexidade de implantação e o impacto comercial potencial. A numeração é própria do Partner Intelligence.
 
-### Dois exemplos de retorno ao comprador
+| Ordem | Análise | Revenda | Exportação | Engenharia | MVP (h) | Complexidade | Impacto |
+|:---:|---|:---:|:---:|:---:|---:|:---:|:---:|
+| 01 | Benchmark de desempenho | Alta | Alta | Cond. | 28–44 | 3/5 | 5/5 |
+| 02 | Identificação de oportunidades comerciais | Alta | Alta | Cond. | 14–22 | 3/5 | 5/5 |
+| 03 | Recomendação personalizada de produtos | Alta | Alta | Alta | 30–46 | 4/5 | 5/5 |
+| 04 | Inteligência de descontinuação | Alta | Alta | Alta | 14–22 | 2/5 | 4/5 |
+| 05 | Inteligência de lançamentos | Alta | Alta | Alta | 22–36 | 4/5 | 5/5 |
+| 06 | Otimização de showroom | Alta | Alta | Cond. | 24–38 | 3/5 | 5/5 |
+| 07 | Previsibilidade de fornecimento | Cond. | Alta | Alta | 18–30 | 3/5 | 4/5 |
+| 08 | Inteligência de especificação | Cond. | Cond. | Alta | 28–44 | 4/5 | 4/5 |
+| 09 | Antecipação de tendências | Alta | Alta | Alta | 34–52 | 4/5 | 5/5 |
+| 10 | Eficiência de campanhas | Alta | Cond. | Cond. | 40–64 | 5/5 | 4/5 |
 
-**Com vendas e catálogo.** Uma linha com descontinuação confirmada respondeu por 120 dos 600 m² vendidos na família no trimestre. Antes da mudança, vale testar uma alternativa tecnicamente adequada para os itens que concentram esses 20% do volume. A participação indica quanto está exposto à transição, sem pressupor perda de vendas.
+- **Revenda.** Comparar PDVs de porte e perfil semelhantes. Para avaliar exposição, confirmar o produto e o período em que esteve em mostruário. Para fornecimento ou especificação, verificar se o pedido ou projeto pode ser ligado ao PDV.
+- **Exportação.** Comparar importadores por mix, porte e tipo de operação, mesmo em cidades ou países diferentes. Verificar a elegibilidade do produto no destino. Campanhas e especificações exigem vínculo com a operação atendida. O piloto dispensa dados da concorrência local.
+- **Engenharia.** Comparar obras de finalidade, porte e etapa semelhantes. Avaliar showroom apenas onde houver exposição. Para medir campanhas, identificar as obras atendidas e respeitar o ciclo de decisão de cada projeto.
 
-**Com saldo e prazos de entrega.** Um item tem 360 m² disponíveis e vende 60 m² por semana. O saldo cobre seis semanas. A carga em aberto chega em cinco semanas e a seguinte em nove. Esperar pela segunda deixa três semanas de demanda potencialmente descoberta, ou 180 m². Avaliar a inclusão na carga atual antes do fechamento.
+### Pipeline e esforço por análise
 
-Os exemplos são fictícios. O segundo supõe ritmo estável e nenhuma outra entrada. Os 180 m² representam a demanda projetada no intervalo descoberto. A quantidade final também depende da cobertura desejada após a entrega, da margem de segurança e da embalagem.
+Cada linha descreve a primeira versão utilizável em um canal piloto. A preparação da análise 01 inclui a base comum. As demais reaproveitam os cadastros, os períodos validados e os grupos de comparação.
 
-### Primeiro teste sugerido
+| Análise | Preparar dados | Analisar | Validar e entregar ao parceiro |
+|---|---|---|---|
+| **01 · Benchmark** | Conciliar parceiro, produto, unidade e período. Distinguir venda zero de falha de coleta. **12–18 h** | Formar grupos por perfil, porte e mix anterior. Comparar crescimento e participação com a mediana dos demais parceiros. **10–16 h** | Verificar a estabilidade do grupo e entregar a comparação com a faixa de resultados observados. **6–10 h** |
+| **02 · Oportunidades** | Selecionar categorias elegíveis e períodos comparáveis. **4–6 h** | Medir diferenças persistentes de participação em pontos percentuais. **6–10 h** | Conferir o histórico de oferta e priorizar categorias para investigação. **4–6 h** |
+| **03 · Produtos** | Cruzar o mix do parceiro com o catálogo vigente por canal e destino. **8–12 h** | Ordenar produtos pela afinidade com o parceiro e pela aceitação entre pares que os ofereceram. **14–22 h** | Testar em períodos posteriores e propor até três referências, com justificativa e critério de sucesso. **8–12 h** |
+| **04 · Descontinuação** | Vincular vendas às saídas de linha confirmadas pela PBG. **4–6 h** | Calcular a parcela do volume afetada e buscar substitutos por aplicação, formato e acabamento. **6–10 h** | Validar compatibilidade técnica e propor alternativas com prazo para transição. **4–6 h** |
+| **05 · Lançamentos** | Reunir atributos da nova coleção e datas de oferta de lançamentos semelhantes. **6–10 h** | Comparar a adoção inicial por perfil e estimar afinidade com o mix local. **10–16 h** | Simular estreias passadas usando apenas dados conhecidos na época e selecionar itens para teste. **6–10 h** |
+| **06 · Showroom** | Relacionar produto, posição e período de exposição às vendas. **8–12 h** | Comparar desempenho em espaços semelhantes da rede e identificar alternativas para a mesma posição. **10–16 h** | Propor uma troca e definir como acompanhar o volume total da categoria. **6–10 h** |
+| **07 · Fornecimento** | Relacionar os itens mais vendidos aos prazos previstos e realizados da PBG. **6–10 h** | Medir atrasos e variação dos prazos por produto e rota comparável. **8–12 h** | Conferir a cobertura do histórico e indicar os itens que exigem maior antecedência na negociação. **4–8 h** |
+| **08 · Especificação** | Vincular amostras, especificações e pedidos às obras identificadas. **10–16 h** | Comparar a adoção de soluções por aplicação e tipo de empreendimento. **10–16 h** | Confirmar requisitos técnicos e apresentar opções usadas em projetos semelhantes. **8–12 h** |
+| **09 · Tendências** | Construir séries de participação por formato, material e acabamento. **8–12 h** | Medir se mudanças em outros grupos costumam anteceder as do parceiro. **16–24 h** | Testar em meses posteriores que ficaram fora do ajuste e emitir alertas apenas se superarem uma previsão sazonal simples. **10–16 h** |
+| **10 · Campanhas** | Relacionar ação, custo, beneficiário, datas e resultado observado. **12–18 h** | Comparar operações com histórico semelhante antes e depois da ação, considerando campanhas simultâneas. **18–30 h** | Avaliar a incerteza e recomendar o próximo teste. Sem comparação válida, apresentar apenas a evolução observada. **10–16 h** |
 
-Um importador, uma família de produtos e uma decisão real de compra. Usar o arquivo que o parceiro já consegue exportar e devolver uma página que ele possa consultar sem acesso ao Tableau da PBG.
+### Cronograma e critérios do piloto
 
-| Etapa | Ação | Esforço do analista |
+| Etapa | Entrega | Esforço do analista |
 |---|---|---:|
-| Acordo de dados | Definir a decisão, o prazo para alterar o pedido, os campos disponíveis e o canal de troca. | 3–5 h |
-| Integração | Relacionar produtos, períodos e unidades. Conferir recebimentos, pedidos em aberto e saldos disponíveis. | 4–6 h |
-| Análise | Entregar prioridades, justificativas e prazos. Indicar os dados que o comprador precisa confirmar. | 2–4 h |
-| Revisão | Registrar a decisão do comprador e verificar o resultado no ciclo seguinte. | 3–5 h |
-| **Total do teste** | **Estimativa adicional para o piloto manual, sem automação ou tempo de observação.** | **12–20 h** |
+| **01–03 · Piloto** | Comparação com pares, oportunidades por categoria e produtos para teste | **72–112 h** |
+| 04–07 · Portfólio e operação | Transições de coleção, lançamentos, exposição e prazos de fornecimento | 78–126 h |
+| 08–10 · Projetos e ações comerciais | Especificações, tendências e avaliação de campanhas | 102–160 h |
+| **01–10 · Total** | **Dez análises em sequência** | **252–398 h** |
 
-**Como avaliar.** Confirmar se o relatório chegou a tempo e quais decisões o comprador tomou com ele. Acompanhar dias sem estoque e itens com cobertura acima da meta acordada, quando houver dados. Para a PBG, comparar o erro de previsão do próximo pedido com e sem sell-out, nos mesmos produtos e períodos futuros, usando apenas dados disponíveis na data de cada previsão. Um ciclo permite avaliar a utilidade do relatório. A medição de impacto exige acompanhar mais ciclos.
+Com **20 h semanais** de um analista, o piloto leva cerca de **4–6 semanas** e o conjunto completo, **13–20 semanas**, incluindo o piloto. As estimativas pressupõem fontes acessíveis e uma primeira aplicação por análise. A expansão para os demais canais, a automação, as demandas à TI e o tempo de observação dos resultados ficam fora da conta.
 
-[Voltar à ordem de implementação](#ordem)
+**Primeiro teste.** Começar com uma família de produtos e um parceiro de Revenda com histórico consistente e pares suficientes. Fazer consultas de leitura na Gold, usar a Silver para conferências autorizadas e montar a análise em Python ou Tableau. Validar os vínculos entre produto, parceiro e período antes de estender a análise a outro canal.
+
+**Devolutiva.** Entregar mensalmente uma página com a oportunidade, a evidência, a decisão recomendada e o indicador de acompanhamento. Pedir dados semanais apenas quando a análise puder mudar uma decisão antes do próximo fechamento. A cada trimestre, revisar com o parceiro as sugestões adotadas e a evolução das famílias testadas.
+
+**Confidencialidade e limites.** Exibir dados individuais apenas ao próprio parceiro. Usar referências agregadas da carteira PBG e omitir comparações quando houver poucos participantes ou risco de identificação. Nesse caso, priorizar análises de ciclo de produto e fornecimento. A participação na carteira observada não representa participação de mercado. Ausência de venda pode refletir falta de oferta.
+
+**Critério para avançar.** Registrar quais recomendações o parceiro testou e comparar a evolução do volume da família com o histórico e os pares. Para a PBG, acompanhar quantos produtos testados ganharam vendas recorrentes. Definir a janela de avaliação com o parceiro antes do teste.
+
+[Voltar à ordem de implementação dos projetos](#ordem)
 
 ## Planejamento
 
@@ -299,7 +318,7 @@ Um importador, uma família de produtos e uma decisão real de compra. Usar o ar
 
 Os projetos 01 e 04 mantêm as estimativas originais. Os demais prazos são preliminares e pressupõem o reaproveitamento dos cadastros e das validações anteriores. As horas medem trabalho do analista. O calendário pode se estender durante aprovações, coleta de dados, testes comerciais e implantação pela TI.
 
-As evoluções dos projetos 01 e 04 somam **122–208 h adicionais**. Antes de programá-las, revisar as tarefas compartilhadas com os projetos de lançamentos, demanda e preços. O piloto de Exportação tem orçamento de horas próprio.
+As evoluções dos projetos 01 e 04 somam **122–208 h adicionais**. Antes de programá-las, revisar as tarefas compartilhadas com os projetos de lançamentos, demanda e preços. O [PBG Partner Intelligence](#pbg-partner-intelligence) tem estimativa separada de **252–398 h**. Para montar um cronograma conjunto, descontar as atividades já cobertas pelos projetos 01, 04, 05, 07 e 08.
 
 <a name="metodo"></a>
 
