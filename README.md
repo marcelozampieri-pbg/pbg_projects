@@ -176,7 +176,6 @@ Estimar como o volume e a margem podem mudar diante de uma alteração de preço
 
 ## PBG Exporação?
 
-[Pipeline detalhado das análises 01 a 03](./PBG%20Partner%20Intelligence/Pipeline.md)
 
 **O que o parceiro ganha ao compartilhar o sell-out?** Indicações de quais categorias desenvolver, quais produtos testar e quando rever uma decisão. A PBG cruza as vendas do parceiro com o desempenho agregado de operações comparáveis, o ciclo das coleções e o histórico de exposição, especificação e fornecimento. Com os resultados dos testes, a PBG pode ajustar o portfólio, os lançamentos e os investimentos de cada canal.
 
