@@ -6,7 +6,7 @@
 
 ## Visão geral
 
-[Ordem de implementação](#ordem) · [PBG Partner Intelligence](#pbg-partner-intelligence) · [Planejamento](#planejamento) · [Arquitetura e governança](#metodo)
+[Ordem de implementação](#ordem) · [PBG Exporação?](#pbg-partner-intelligence)
 
 <a name="ordem"></a>
 
