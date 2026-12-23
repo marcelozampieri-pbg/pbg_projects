@@ -19,15 +19,13 @@ Selecione um projeto para ver o objetivo, as etapas e a entrega da primeira vers
 | Ordem | Projeto | Decisão apoiada | MVP | Complexidade | Impacto |
 |:---:|---|---|---:|:---:|:---:|
 | 01 | [Smart Portfolio Intelligence](#p01) | Escolher o mix por loja | 60–92 h | 4/5 | 5/5 |
-| 02 | [Análise de vendas perdidas](#p02) | Corrigir gargalos de conversão | 28–44 h | 2/5 | 3/5 |
-| 03 | [Expansão de mercado](#p03) | Priorizar mercados para prospecção | 40–64 h | 3/5 | 4/5 |
-| 04 | [Marketing Investment Intelligence](#p04) | Alocar a próxima parcela do orçamento | 98–158 h | 5/5 | 5/5 |
-| 05 | [Eficiência de amostras](#p05) | Escolher amostras e destinatários | 48–76 h | 4/5 | 4/5 |
-| 06 | [Eficiência de reformas](#p06) | Avaliar a recuperação do investimento | 56–92 h | 4/5 | 4/5 |
-| 07 | [Otimização de showroom](#p07) | Distribuir o espaço de exposição | 40–64 h | 3/5 | 4/5 |
-| 08 | [Inteligência de lançamentos](#p08) | Escolher onde estrear uma coleção | 54–88 h | 4/5 | 4/5 |
-| 09 | [Previsão de demanda e ruptura de estoque](#p09) | Antecipar a reposição | 76–124 h | 5/5 | 5/5 |
-| 10 | [Otimização de preços](#p10) | Proteger a margem ao revisar preços | 80–136 h | 5/5 | 5/5 |
+| 02 | [Marketing Investment Intelligence](#p03) | Alocar a próxima parcela do orçamento | 98–158 h | 5/5 | 5/5 |
+| 03 | [Eficiência de amostras](#p03) | Escolher amostras e destinatários | 48–76 h | 4/5 | 4/5 |
+| 04 | [Eficiência de reformas](#p04) | Avaliar a recuperação do investimento | 56–92 h | 4/5 | 4/5 |
+| 05 | [Otimização de showroom](#p05) | Distribuir o espaço de exposição | 40–64 h | 3/5 | 4/5 |
+| 06 | [Inteligência de lançamentos](#p06) | Escolher onde estrear uma coleção | 54–88 h | 4/5 | 4/5 |
+| 07 | [Previsão de demanda e ruptura de estoque](#p07) | Antecipar a reposição | 76–124 h | 5/5 | 5/5 |
+| 08 | [Otimização de preços](#p08) | Proteger a margem ao revisar preços | 80–136 h | 5/5 | 5/5 |
 
 **Dez MVPs · 580–938 h · 29–47 semanas** para um analista com 20 h semanais, em sequência. O [PBG Partner Intelligence](#pbg-partner-intelligence) tem cronograma próprio e pode reaproveitar a base de produtos e parceiros do projeto 01.
 
