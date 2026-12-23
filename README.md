@@ -238,48 +238,53 @@ Estimar como o volume e a margem podem mudar diante de uma alteração de preço
 
 <a name="exportacao"></a>
 
-## Exportação · benefícios por importador
+## Exportação · análises em troca do sell-out
 
-**Proposta de piloto para os projetos 01, 04 e 05.** Quando a compra se concentra em uma empresa, a unidade de decisão é o **importador × família de produtos × ciclo de compra**. O objetivo é facilitar a especificação, o primeiro pedido e a reposição. Os testes dispensam preços de concorrentes e comparações entre lojas da mesma cidade.
+**O que o importador recebe?** Antes de fechar a próxima compra, o parceiro recebe uma página com os produtos que merecem atenção, a ação sugerida, o motivo e o prazo para decidir. A recomendação pode ser antecipar um item, adiar uma compra ou manter um pedido já em trânsito.
 
-| Necessidade do parceiro | Benefício a testar | O que combinar com o importador | Como acompanhar |
-|---|---|---|---|
-| Apresentar a coleção | Kit digital no idioma do parceiro, com fichas técnicas, imagens de aplicação e catálogo editável com a marca da loja | Selecionar uma família, adaptar o material e registrar o início do uso | Produtos publicados e pedidos de orçamento da família |
-| Capacitar uma equipe pequena | Treinamento remoto curto, gravado, com roteiro de venda e respostas a dúvidas técnicas | Levar dúvidas recorrentes e aplicar o roteiro em atendimentos reais | Orçamentos por atendimento e principais objeções, se disponíveis |
-| Evitar estoque parado no lançamento | Curadoria de um lote piloto com poucas referências complementares e amostras compactas no próximo embarque, se viável | Escolher as referências e registrar recebimento e exposição | Tempo até o primeiro pedido pago e até a primeira reposição |
-| Disputar uma obra | Apoio a uma especificação real com paginação, simulação de ambiente e alternativas de acabamento | Compartilhar o perfil do projeto, o prazo e o desfecho da proposta, sem dados pessoais | Propostas convertidas, prazo de resposta e margem do pedido |
-| Planejar a próxima importação | Sugestão de reposição por família e simulação de carga mista com Logística | Informar o saldo disponível ou a cobertura aproximada e a próxima janela de embarque | Intervalo de recompra e custo logístico por m² |
-| Divulgar uma linha com risco limitado | Campanha conjunta com materiais locais e teto de apoio aprovado antes do teste | Definir uma ação, uma data, o custo e um identificador para as consultas geradas | Consultas qualificadas, pedidos associados e custo por consulta |
+A PBG cruza as vendas locais informadas pelo parceiro (*sell-out*) com o catálogo, as mudanças de coleção e, quando disponíveis, os prazos de produção e entrega. O piloto combina os projetos [01](#p01), [08](#p08) e [09](#p09). Cada importador recebe apenas a análise da própria operação, por produto e família. A comparação usa o histórico dele e dispensa dados de concorrentes ou de outras lojas na região.
 
-### Como escolher o benefício com o parceiro
+### Análises propostas
 
-Antes de oferecer uma ação, fazer três perguntas ao importador. Registrar as respostas no controle comercial interno a cada ciclo.
+| Análise | Decisão do importador | Ganho para a PBG |
+|---|---|---|
+| Ritmo de venda | Identificar itens que aceleraram ou desaceleraram em m² por semana. Conferir se houve um pico isolado, como uma venda para uma obra, antes de repetir o lote. | Separar vendas recorrentes de pedidos excepcionais na previsão de demanda. |
+| Composição do mix | Ver quais formatos, acabamentos e linhas ganham participação nas vendas. Selecionar produtos do catálogo com características semelhantes para testar. | Direcionar a oferta ao perfil de compra observado. |
+| Troca de coleção | Se uma saída de linha estiver confirmada, medir a parcela das vendas afetada e avaliar alternativas de mesma aplicação, formato e acabamento antes da mudança. | Planejar a transição e preservar vendas da família. |
+| Desempenho de lançamentos | Comparar as primeiras semanas de oferta com as de lançamentos semelhantes do próprio parceiro. Ver se o volume total da família cresceu ou se as vendas mudaram de item. | Avaliar a aceitação local e ajustar os próximos lotes. |
+| Recebimentos e vendas | Conferir, em vários ciclos, se o volume recebido supera o vendido e revisar o tamanho do lote antes da recompra. | Distinguir abastecimento inicial de consumo recorrente. |
+| Cobertura e risco de falta | Com saldo e entradas datadas, identificar quais produtos podem acabar antes da próxima entrega e até quando é possível intervir. | Priorizar a produção e a expedição dos itens críticos. |
+| Próximo embarque | Simular o que incluir, reduzir ou adiar, considerando a previsão de vendas, os pedidos em trânsito, o limite de carga e as embalagens. | Consolidar pedidos com antecedência e reduzir ajustes urgentes. |
 
-1. **Qual linha os clientes pediram e você teve dificuldade de vender?** Registrar a aplicação, o formato e o acabamento mais citados.
-2. **Onde a venda travou?** Se faltou material, testar o kit. Se faltou segurança técnica, priorizar treinamento ou apoio à obra. Se o obstáculo foi o tamanho da compra, estudar o lote piloto ou a carga mista.
-3. **O que precisa acontecer para incluir a linha no próximo pedido?** Combinar uma meta verificável e a data de revisão. Se a barreira for preço, registrar a objeção e avaliar a margem antes de propor um incentivo.
+### Frequência e dados necessários
+
+- **Mensal por padrão.** Entregar a revisão do mix, dos lançamentos e das mudanças de coleção antes do próximo pedido. Quando possível, um único arquivo mensal com vendas por semana preserva o detalhe e reduz o trabalho de envio.
+- **Semanal quando ainda for possível agir.** Se o giro ou a previsão de chegada mudar a decisão sobre uma carga em aberto, enviar um alerta apenas para os itens afetados, antes do prazo de alteração. Se o pedido já estiver fechado, combinar a próxima revisão útil com o comprador.
+- **Arquivo mínimo.** Período, código do produto, unidade e volume vendido líquido de devoluções. Mapear o código local para o da PBG uma vez. Distinguir venda zero de período sem informação. Dispensar dados pessoais de consumidores. Para comparar lançamentos, confirmar a data em que cada produto ficou disponível.
+- **Para recomendar quantidade e data.** Confirmar o saldo disponível na data de corte, os recebimentos e as entradas previstas, sem contar a mesma carga duas vezes. A PBG complementa com pedidos em aberto, previsão de chegada ao parceiro, prazos de alteração e múltiplos de embalagem.
+- **Limites.** Uma queda nas vendas pode refletir indisponibilidade. Sem saldo validado, indicar tendências e itens a revisar. A diferença entre remessas e vendas, isoladamente, não mede estoque. Para itens de giro irregular, ampliar a janela de análise e sinalizar a incerteza.
+
+### Dois exemplos de retorno ao comprador
+
+**Com vendas e catálogo.** Uma linha com descontinuação confirmada respondeu por 120 dos 600 m² vendidos na família no trimestre. Antes da mudança, vale testar uma alternativa tecnicamente adequada para os itens que concentram esses 20% do volume. A participação indica quanto está exposto à transição, sem pressupor perda de vendas.
+
+**Com saldo e prazos de entrega.** Um item tem 360 m² disponíveis e vende 60 m² por semana. O saldo cobre seis semanas. A carga em aberto chega em cinco semanas e a seguinte em nove. Esperar pela segunda deixa três semanas de demanda potencialmente descoberta, ou 180 m². Avaliar a inclusão na carga atual antes do fechamento.
+
+Os exemplos são fictícios. O segundo supõe ritmo estável e nenhuma outra entrada. Os 180 m² representam a demanda projetada no intervalo descoberto. A quantidade final também depende da cobertura desejada após a entrega, da margem de segurança e da embalagem.
 
 ### Primeiro teste sugerido
 
-Se a dificuldade for apresentar a coleção, começar pelo **kit digital no idioma do importador** para uma família já comprada. O parceiro recebe uma ferramenta de venda sem precisar importar material adicional. Testar um benefício por vez ajuda a entender o que vale repetir.
+Um importador, uma família de produtos e uma decisão real de compra. Usar o arquivo que o parceiro já consegue exportar e devolver uma página que ele possa consultar sem acesso ao Tableau da PBG.
 
 | Etapa | Ação | Esforço do analista |
 |---|---|---:|
-| Escolha | Identificar uma dificuldade do parceiro e registrar o histórico de pedidos e a duração típica de um ciclo. | 3–5 h |
-| Preparação | Selecionar os materiais existentes, definir o custo máximo, a meta e a data de ativação. | 4–6 h |
-| Acompanhamento | Confirmar uso e reunir um retorno curto do parceiro sobre a linha apoiada. | 2–4 h |
-| Decisão | Revisar recompra, margem e custo com Exportação e decidir entre repetir, ajustar ou encerrar. | 3–5 h |
-| **Total do teste** | **Estimativa separada para um importador e uma família.** | **12–20 h** |
+| Acordo de dados | Definir a decisão, o prazo para alterar o pedido, os campos disponíveis e o canal de troca. | 3–5 h |
+| Integração | Relacionar produtos, períodos e unidades. Conferir recebimentos, pedidos em aberto e saldos disponíveis. | 4–6 h |
+| Análise | Entregar prioridades, justificativas e prazos. Indicar os dados que o comprador precisa confirmar. | 2–4 h |
+| Revisão | Registrar a decisão do comprador e verificar o resultado no ciclo seguinte. | 3–5 h |
+| **Total do teste** | **Estimativa adicional para o piloto manual, sem automação ou tempo de observação.** | **12–20 h** |
 
-**Medição.** Usar a entrega da mercadoria e a ativação do material como marcos distintos. Observar pelo menos um ciclo completo a partir da ativação com produto disponível. Comparar com ciclos anteriores da mesma família, registrando diferenças de estoque, câmbio, frete e tamanho do lote. Se houver uma segunda família comparável, escalonar a ativação e observar as duas antes e depois. Se houver uma única família, tratar a variação como sinal descritivo.
-
-**Dados mínimos.** Registrar código interno do parceiro, família, benefício, datas, custo de execução, data e volume do próximo pedido pago. Se o parceiro puder compartilhar dados agregados, acrescentar consultas, orçamentos, vendas locais e saldo. Uma compra do importador é *sell-in*. O *sell-out* depende de vendas ao consumidor informadas pelo parceiro.
-
-**Exemplo ilustrativo.** Se os três intervalos anteriores entre pedidos pagos da família foram 82, 90 e 104 dias, a mediana é 90 dias. Uma nova compra em 78 dias representa uma antecipação de 12 dias. Conferir também o volume e a margem no ciclo completo, pois antecipar um pedido pode apenas mudar a data do faturamento.
-
-**Decisão.** Antes do teste, combinar a meta de recompra, a margem mínima e o teto de custo. Repetir em outra família se o material foi usado e as metas foram atingidas. Ajustar se houve uso, mas o resultado ficou aquém da meta. Suspender se o custo ultrapassar o limite. Marcar como inconclusivo se o ciclo ainda estiver aberto ou se faltarem dados. Uma recompra isolada não comprova retorno incremental.
-
-O piloto depende de adesão do parceiro e validação comercial. Tradução, produção criativa, amostras, frete, incentivos e tempo de mercado ficam fora da estimativa de horas do analista. Os benefícios são opções para avaliação, sem compromisso de concessão.
+**Como avaliar.** Confirmar se o relatório chegou a tempo e quais decisões o comprador tomou com ele. Acompanhar dias sem estoque e itens com cobertura acima da meta acordada, quando houver dados. Para a PBG, comparar o erro de previsão do próximo pedido com e sem sell-out, nos mesmos produtos e períodos futuros, usando apenas dados disponíveis na data de cada previsão. Um ciclo permite avaliar a utilidade do relatório. A medição de impacto exige acompanhar mais ciclos.
 
 [Voltar à ordem de implementação](#ordem)
 
