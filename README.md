@@ -1,7 +1,5 @@
 # PBG | Marketing Intelligence Projects
 
-**Empresa:** Portobello Group  
-**Área:** Marketing (MKT)  
 **Responsável:** Marcelo Zampieri Pereira da Silva
 
 ## Visão geral
