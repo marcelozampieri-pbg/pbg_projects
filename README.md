@@ -23,9 +23,8 @@ Selecione um projeto para ver o objetivo, as etapas e a entrega da primeira vers
 | 03 | [Eficiência de amostras](#p03) | Escolher amostras e destinatários | 48–76 h | 4/5 | 4/5 |
 | 04 | [Eficiência de reformas](#p04) | Avaliar a recuperação do investimento | 56–92 h | 4/5 | 4/5 |
 | 05 | [Otimização de showroom](#p05) | Distribuir o espaço de exposição | 40–64 h | 3/5 | 4/5 |
-| 06 | [Inteligência de lançamentos](#p06) | Escolher onde estrear uma coleção | 54–88 h | 4/5 | 4/5 |
-| 07 | [Previsão de demanda e ruptura de estoque](#p07) | Antecipar a reposição | 76–124 h | 5/5 | 5/5 |
-| 08 | [Otimização de preços](#p08) | Proteger a margem ao revisar preços | 80–136 h | 5/5 | 5/5 |
+| 06 | [Previsão de demanda e ruptura de estoque](#p06) | Antecipar a reposição | 76–124 h | 5/5 | 5/5 |
+| 07 | [Otimização de preços](#p07) | Proteger a margem ao revisar preços | 80–136 h | 5/5 | 5/5 |
 
 **Dez MVPs · 580–938 h · 29–47 semanas** para um analista com 20 h semanais, em sequência. O [PBG Partner Intelligence](#pbg-partner-intelligence) tem cronograma próprio e pode reaproveitar a base de produtos e parceiros do projeto 01.
 
@@ -56,47 +55,9 @@ Identificar quais faixas de preço e formatos têm saída em cada ponto de venda
 
 [Voltar à ordem de implementação](#ordem)
 
-<a name="p02"></a>
+<a name="p01"></a>
 
-### 02. Análise de vendas perdidas
-
-Descobrir em quais lojas os atendimentos deixam de virar vendas e separar os motivos que exigem ações diferentes, como preço, falta de produto ou ausência de determinada linha.
-
-| Etapa | Trabalho previsto | Esforço |
-|---|---|---:|
-| Definições | Distinguir atendimento, orçamento, venda concluída e perda declarada. | 4–6 h |
-| Qualidade | Conferir cobertura das respostas e separar dias sem coleta de dias sem vendas. | 6–10 h |
-| Classificação | Agrupar motivos equivalentes e tratar respostas com mais de um motivo. | 6–10 h |
-| Painel | Medir conversão e frequência de cada motivo por loja e período. | 8–12 h |
-| Validação | Conferir os motivos com a equipe de campo e definir a primeira ação corretiva. | 4–6 h |
-| **Total do MVP** | Complexidade 2/5 · Impacto 3/5 | **28–44 h** |
-
-**Entrega.** Lista de barreiras por PDV com uma ação proposta para cada uma. Mostrar atendimentos e taxa de resposta ao lado da conversão.
-
-[Voltar à ordem de implementação](#ordem)
-
-<a name="p03"></a>
-
-### 03. Expansão de mercado
-
-Selecionar municípios com potencial de consumo e baixa presença comercial. Para Exportação, priorizar oportunidades na carteira de cada importador quando faltarem referências locais comparáveis.
-
-| Etapa | Trabalho previsto | Esforço |
-|---|---|---:|
-| Escopo | Definir mercado elegível, unidade geográfica e cobertura comercial atual. | 6–10 h |
-| Integração | Cruzar cadastros de lojas, vendas e indicadores de consumo com vigência conhecida. | 10–16 h |
-| Priorização | Comparar mercados semelhantes e separar ausência de operação de falhas de coleta. | 10–18 h |
-| Visualização | Montar mapa de cobertura e lista de oportunidades com justificativa. | 8–12 h |
-| Validação | Verificar viabilidade logística e comercial com os responsáveis pelos mercados. | 6–8 h |
-| **Total do MVP** | Complexidade 3/5 · Impacto 4/5 | **40–64 h** |
-
-**Entrega.** Lista de localidades para prospecção e, na carteira externa, famílias de produtos a apresentar ao parceiro. Mostrar quais hipóteses ainda precisam de confirmação local.
-
-[Voltar à ordem de implementação](#ordem)
-
-<a name="p04"></a>
-
-### 04. Marketing Investment Intelligence
+### 02. Marketing Investment Intelligence
 
 Comparar ações de Revenda, Engenharia e Exportação e estimar, quando os dados permitirem, a margem adicional gerada por cada ação. Começar por um piloto de Revenda e respeitar o ciclo de compra de cada canal.
 
@@ -118,9 +79,9 @@ Comparar ações de Revenda, Engenharia e Exportação e estimar, quando os dado
 
 [Voltar à ordem de implementação](#ordem)
 
-<a name="p05"></a>
+<a name="p02"></a>
 
-### 05. Eficiência de amostras
+### 03. Eficiência de amostras
 
 Identificar quais amostras chegam ao cliente, geram especificações e precedem pedidos ou recompras que justificam o custo de produto e frete.
 
@@ -137,9 +98,9 @@ Identificar quais amostras chegam ao cliente, geram especificações e precedem 
 
 [Voltar à ordem de implementação](#ordem)
 
-<a name="p06"></a>
+<a name="p03"></a>
 
-### 06. Eficiência de reformas
+### 04. Eficiência de reformas
 
 Verificar se o resultado adicional após uma reforma, abertura ou atualização de showroom cobre o custo da intervenção. Analisar aberturas separadamente por não terem histórico próprio anterior.
 
@@ -156,9 +117,9 @@ Verificar se o resultado adicional após uma reforma, abertura ou atualização 
 
 [Voltar à ordem de implementação](#ordem)
 
-<a name="p07"></a>
+<a name="p04"></a>
 
-### 07. Otimização de showroom
+### 05. Otimização de showroom
 
 Selecionar o que manter, substituir ou testar em cada espaço de exposição, considerando margem, giro e a variedade mínima de formatos, materiais e faixas de preço.
 
@@ -175,28 +136,9 @@ Selecionar o que manter, substituir ou testar em cada espaço de exposição, co
 
 [Voltar à ordem de implementação](#ordem)
 
-<a name="p08"></a>
+<a name="p05"></a>
 
-### 08. Inteligência de lançamentos
-
-Usar o desempenho de coleções semelhantes para selecionar os primeiros PDVs ou importadores de um lançamento e dimensionar um lote de teste.
-
-| Etapa | Trabalho previsto | Esforço |
-|---|---|---:|
-| Definição | Escolher o horizonte de adoção e a data em que o produto ficou disponível. | 8–12 h |
-| Histórico | Reunir atributos conhecidos na estreia e o histórico de oferta de coleções anteriores. | 12–20 h |
-| Estimativa | Comparar uma regra por similaridade com um modelo de previsão por perfil de cliente. | 14–24 h |
-| Teste | Simular lançamentos passados sem usar informações posteriores à data de decisão. | 12–20 h |
-| Entrega | Propor carteira inicial, lote de teste e critério para ampliar a oferta. | 8–12 h |
-| **Total do MVP** | Complexidade 4/5 · Impacto 4/5 | **54–88 h** |
-
-**Entrega.** Lista de clientes para o lançamento, com estimativa de adoção e incerteza. Acompanhar pedidos iniciais e recompra em separado.
-
-[Voltar à ordem de implementação](#ordem)
-
-<a name="p09"></a>
-
-### 09. Previsão de demanda e ruptura de estoque
+### 06. Previsão de demanda e ruptura de estoque
 
 Estimar a demanda por produto e local durante o prazo de reposição. Só emitir alertas de ruptura quando houver saldo, entradas previstas e prazo de entrega confiáveis no mesmo local.
 
@@ -214,9 +156,9 @@ Estimar a demanda por produto e local durante o prazo de reposição. Só emitir
 
 [Voltar à ordem de implementação](#ordem)
 
-<a name="p10"></a>
+<a name="p06"></a>
 
-### 10. Otimização de preços
+### 07. Otimização de preços
 
 Estimar como o volume e a margem podem mudar diante de uma alteração de preço. Separar preço ao consumidor, preço anunciado e preço de faturamento para o parceiro.
 
