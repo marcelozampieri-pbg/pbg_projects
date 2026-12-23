@@ -6,8 +6,6 @@
 
 ## Visão geral
 
-Os três primeiros projetos ajudam a escolher o mix de cada loja, entender as vendas perdidas e priorizar novos mercados. Os seguintes usam essas informações para avaliar investimentos, testar lançamentos, planejar reposições e revisar preços.
-
 [Ordem de implementação](#ordem) · [PBG Partner Intelligence](#pbg-partner-intelligence) · [Planejamento](#planejamento) · [Arquitetura e governança](#metodo)
 
 <a name="ordem"></a>
@@ -25,8 +23,6 @@ Selecione um projeto para ver o objetivo, as etapas e a entrega da primeira vers
 | 05 | [Otimização de showroom](#p05) | Distribuir o espaço de exposição | 40–64 h | 3/5 | 4/5 |
 | 06 | [Previsão de demanda e ruptura de estoque](#p06) | Antecipar a reposição | 76–124 h | 5/5 | 5/5 |
 | 07 | [Otimização de preços](#p07) | Proteger a margem ao revisar preços | 80–136 h | 5/5 | 5/5 |
-
-**Dez MVPs · 580–938 h · 29–47 semanas** para um analista com 20 h semanais, em sequência. O [PBG Partner Intelligence](#pbg-partner-intelligence) tem cronograma próprio e pode reaproveitar a base de produtos e parceiros do projeto 01.
 
 A numeração indica a ordem de execução. As duas pastas originais mantêm os nomes anteriores para preservar os links. O estudo de investimentos, documentado na pasta 02, ocupa a posição 04 neste plano.
 
@@ -178,13 +174,11 @@ Estimar como o volume e a margem podem mudar diante de uma alteração de preço
 
 <a name="exportacao"></a>
 
-## PBG Partner Intelligence
+## PBG Exporação?
 
 [Pipeline detalhado das análises 01 a 03](./PBG%20Partner%20Intelligence/Pipeline.md)
 
 **O que o parceiro ganha ao compartilhar o sell-out?** Indicações de quais categorias desenvolver, quais produtos testar e quando rever uma decisão. A PBG cruza as vendas do parceiro com o desempenho agregado de operações comparáveis, o ciclo das coleções e o histórico de exposição, especificação e fornecimento. Com os resultados dos testes, a PBG pode ajustar o portfólio, os lançamentos e os investimentos de cada canal.
-
-**Nenhuma das dez análises exige dados de estoque.** O parceiro informa período, código do produto, unidade e volume líquido de devoluções por ponto de venda (PDV) ou operação. Quando a construtora aplica o material na obra, a referência passa a ser a especificação ou o consumo por projeto, com cada medida identificada separadamente.
 
 > **Exemplo fictício de entrega.** Os grandes formatos representam 12% dos m² vendidos pelo parceiro e 21% no grupo comparável. Duas referências elegíveis para o canal têm boa aceitação nesse grupo. Confirmar se já foram oferecidas, testar uma delas e acompanhar o volume da família inteira para verificar se houve crescimento ou apenas troca entre produtos.
 
